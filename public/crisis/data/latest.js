@@ -1,13 +1,15 @@
 window.CRISIS_DATA = {
-  "generated_at": "2026-12-17T03:30:13+00:00",
-  "as_of": "2026-12-17",
-  "data_fetched_at": "2026-12-17T03:30:09+00:00",
+  "generated_at": "2026-12-18T02:41:02+00:00",
+  "as_of": "2026-12-18",
+  "data_fetched_at": "2026-12-18T02:40:57+00:00",
   "level": {
-    "level": "留意",
+    "level": "数据不足",
     "decided_by": [
-      "N2"
+      "N1"
     ],
-    "insufficient_nodes": [],
+    "insufficient_nodes": [
+      "N1"
+    ],
     "watch_unknown_nodes": []
   },
   "nodes": [
@@ -28,11 +30,14 @@ window.CRISIS_DATA = {
       "trigger_text": "3 项里至少 2 项偏高",
       "watch_text": "3 项里恰好 1 项偏高",
       "watch_unknown": false,
-      "trials": null,
+      "trials": {
+        "as_hit": "trigger",
+        "as_not_hit": "watch"
+      },
       "month_trigger_day": null,
       "prev_hint": null,
-      "status": "watch",
-      "label": "有苗头"
+      "status": "insufficient",
+      "label": "数据不足"
     },
     {
       "id": "N2",
@@ -52,8 +57,8 @@ window.CRISIS_DATA = {
       "trials": null,
       "month_trigger_day": null,
       "prev_hint": null,
-      "status": "watch",
-      "label": "有苗头"
+      "status": "ok",
+      "label": "未触发"
     },
     {
       "id": "N3",
@@ -180,12 +185,11 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": 12.055544,
-      "date": "2026-11-01",
-      "level": "ok",
-      "label": "未越线",
-      "missing_reason": null,
-      "fetch_failed": false
+      "value": null,
+      "date": null,
+      "level": null,
+      "label": "数据不足（下载失败）",
+      "missing_reason": "下载失败"
     },
     {
       "id": "3",
@@ -226,8 +230,8 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": 4.84,
-      "date": "2026-12-15",
+      "value": 4.9,
+      "date": "2026-12-16",
       "level": null,
       "label": null,
       "missing_reason": null,
@@ -249,12 +253,12 @@ window.CRISIS_DATA = {
       "measure_unit": "%",
       "measure_decimals": 1,
       "cumulative": null,
-      "value": 6974.080078,
-      "date": "2026-12-16",
-      "level": "watch",
-      "label": "有苗头",
+      "value": 7196.600098,
+      "date": "2026-12-17",
+      "level": "ok",
+      "label": "未触发",
       "missing_reason": null,
-      "measure": 10.805188,
+      "measure": 7.959274,
       "month_trigger_day": null,
       "fetch_failed": false
     },
@@ -297,8 +301,8 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": 25.4,
-      "date": "2026-12-15",
+      "value": 23.77,
+      "date": "2026-12-16",
       "level": null,
       "label": null,
       "missing_reason": null,
@@ -321,7 +325,7 @@ window.CRISIS_DATA = {
       "measure_decimals": null,
       "cumulative": null,
       "value": 1.65,
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "level": null,
       "label": null,
       "missing_reason": null,
@@ -365,8 +369,8 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": 0.51,
-      "date": "2026-12-16",
+      "value": 0.59,
+      "date": "2026-12-17",
       "level": "ok",
       "label": "未越线",
       "missing_reason": null,
@@ -388,8 +392,8 @@ window.CRISIS_DATA = {
       "measure_unit": "%",
       "measure_decimals": 1,
       "cumulative": null,
-      "value": 191750.0,
-      "date": "2026-12-05",
+      "value": 187000.0,
+      "date": "2026-12-12",
       "level": "ok",
       "label": "未越线",
       "missing_reason": null,
@@ -527,7 +531,7 @@ window.CRISIS_DATA = {
       "measure_decimals": null,
       "cumulative": null,
       "value": 0.0,
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "level": "ok",
       "label": "未触发",
       "missing_reason": null,
@@ -621,8 +625,8 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": -12.276919,
-      "date": "2026-12-16",
+      "value": -11.88482,
+      "date": "2026-12-17",
       "level": null,
       "label": "下跌",
       "missing_reason": null,
@@ -681,10 +685,18 @@ window.CRISIS_DATA = {
       "url": "https://fred.stlouisfed.org/series/USREC"
     }
   ],
-  "fetch_failures": [],
+  "fetch_failures": [
+    {
+      "id": "2",
+      "name": "融资余额同比",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "kept_previous_file": false,
+      "end": null
+    }
+  ],
   "warnings": [],
   "backtest": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "nodes": [
       {
         "id": "N1",
@@ -696,61 +708,11 @@ window.CRISIS_DATA = {
         ],
         "rule": "3 项里至少 2 项偏高",
         "data_start": "1881-01-01",
-        "judged_start": "2004-04",
-        "judged_end": "2026-09",
-        "rounds": [
-          {
-            "start": "2004-04",
-            "visible": "2004-05-25",
-            "end": "2007-10",
-            "close": "2009-02",
-            "unknown_start": true
-          },
-          {
-            "start": "2010-03",
-            "visible": "2010-06-29",
-            "end": "2010-04",
-            "close": "2010-10",
-            "unknown_start": false
-          },
-          {
-            "start": "2011-02",
-            "visible": "2011-06-29",
-            "end": "2011-05",
-            "close": "2011-11",
-            "unknown_start": false
-          },
-          {
-            "start": "2013-07",
-            "visible": "2013-12-29",
-            "end": "2013-12",
-            "close": "2014-06",
-            "unknown_start": false
-          },
-          {
-            "start": "2020-11",
-            "visible": "2021-03-31",
-            "end": "2021-10",
-            "close": "2022-04",
-            "unknown_start": false
-          },
-          {
-            "start": "2024-10",
-            "visible": "2025-03-31",
-            "end": "2025-01",
-            "close": "2025-07",
-            "unknown_start": false
-          },
-          {
-            "start": "2025-08",
-            "visible": "2025-12-29",
-            "end": "2026-09",
-            "close": null,
-            "unknown_start": false
-          }
-        ],
-        "round_count": 7,
-        "unknown_start_count": 1
+        "judged_start": "2010-01",
+        "judged_end": "2012-11",
+        "rounds": [],
+        "round_count": 0,
+        "unknown_start_count": 0
       },
       {
         "id": "N2",
@@ -1362,7 +1324,7 @@ window.CRISIS_DATA = {
         "rule": "连续 2 个月比去年同月高出 0.5 个百分点以上",
         "data_start": "2019-01-01",
         "judged_start": "2019-01",
-        "judged_end": "2026-10",
+        "judged_end": "2026-11",
         "rounds": [
           {
             "start": "2020-03",
@@ -1575,86 +1537,9 @@ window.CRISIS_DATA = {
         "name": "2 融资余额同比 偏高",
         "against": "N2",
         "window_months": 24,
-        "judged_start": "2003-01",
-        "rounds": [
-          {
-            "start": "2004-04",
-            "visible": "2004-05-25",
-            "end": "2004-04",
-            "close": "2004-10",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2007-05",
-            "visible": "2007-06-25",
-            "end": "2007-10",
-            "close": "2008-04",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2008-07",
-            "lead_months": 13
-          },
-          {
-            "start": "2010-02",
-            "visible": "2010-03-25",
-            "end": "2010-04",
-            "close": "2010-10",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "2008-07",
-            "lag_months": 20
-          },
-          {
-            "start": "2011-02",
-            "visible": "2011-03-25",
-            "end": "2011-05",
-            "close": "2011-11",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2013-07",
-            "visible": "2013-08-25",
-            "end": "2013-12",
-            "close": "2014-06",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2020-11",
-            "visible": "2020-12-25",
-            "end": "2021-10",
-            "close": "2022-04",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2022-06",
-            "lead_months": 18
-          },
-          {
-            "start": "2024-10",
-            "visible": "2024-11-25",
-            "end": "2025-01",
-            "close": "2025-07",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2025-08",
-            "visible": "2025-09-25",
-            "end": "2026-09",
-            "close": null,
-            "unknown_start": false,
-            "category": "待观察"
-          }
-        ],
-        "summary": {
-          "提前命中": 2,
-          "同期或滞后确认": 1,
-          "误报": 4,
-          "待观察": 1,
-          "起点未知": 0
-        }
+        "judged_start": null,
+        "rounds": [],
+        "summary": null
       },
       {
         "node": "N1",
@@ -1680,73 +1565,14 @@ window.CRISIS_DATA = {
         "name": "N1“已出现”：3 项里至少 2 项偏高",
         "against": "N2",
         "window_months": 24,
-        "judged_start": "2004-04",
-        "rounds": [
-          {
-            "start": "2004-04",
-            "visible": "2004-05-25",
-            "end": "2007-10",
-            "close": "2009-02",
-            "unknown_start": true,
-            "category": null
-          },
-          {
-            "start": "2010-03",
-            "visible": "2010-06-29",
-            "end": "2010-04",
-            "close": "2010-10",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2011-02",
-            "visible": "2011-06-29",
-            "end": "2011-05",
-            "close": "2011-11",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2013-07",
-            "visible": "2013-12-29",
-            "end": "2013-12",
-            "close": "2014-06",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2020-11",
-            "visible": "2021-03-31",
-            "end": "2021-10",
-            "close": "2022-04",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2022-06",
-            "lead_months": 15
-          },
-          {
-            "start": "2024-10",
-            "visible": "2025-03-31",
-            "end": "2025-01",
-            "close": "2025-07",
-            "unknown_start": false,
-            "category": "待观察"
-          },
-          {
-            "start": "2025-08",
-            "visible": "2025-12-29",
-            "end": "2026-09",
-            "close": null,
-            "unknown_start": false,
-            "category": "待观察"
-          }
-        ],
+        "judged_start": "2010-01",
+        "rounds": [],
         "summary": {
-          "提前命中": 1,
+          "提前命中": 0,
           "同期或滞后确认": 0,
-          "误报": 3,
-          "待观察": 2,
-          "起点未知": 1
+          "误报": 0,
+          "待观察": 0,
+          "起点未知": 0
         }
       },
       {
@@ -3118,17 +2944,9 @@ window.CRISIS_DATA = {
         "nodes": [
           {
             "node": "N1",
-            "status": "有数据",
-            "judged_start": "2004-04",
-            "rounds": [
-              {
-                "start": "2004-04",
-                "visible": "2004-05-25",
-                "end": "2007-10",
-                "close": "2009-02",
-                "unknown_start": true
-              }
-            ]
+            "status": "数据不足",
+            "judged_start": "2010-01",
+            "rounds": []
           },
           {
             "node": "N2",
@@ -3189,8 +3007,16 @@ window.CRISIS_DATA = {
     ],
     "skipped": [
       {
+        "what": "2 融资余额同比",
+        "reason": "没有原始数据文件，N1 的“已出现”条件里这一项按缺失计算"
+      },
+      {
         "what": "12 萨姆规则读数 的 2025-10",
         "reason": "这些月份没有数据，按不判断处理"
+      },
+      {
+        "what": "2 融资余额同比 偏高",
+        "reason": "没有原始数据文件，不做分类统计"
       },
       {
         "what": "N1 的“有苗头”条件（3 项里恰好 1 项偏高）",
