@@ -1,14 +1,18 @@
 window.CRISIS_DATA = {
-  "generated_at": "2026-12-18T02:41:02+00:00",
-  "as_of": "2026-12-18",
-  "data_fetched_at": "2026-12-18T02:40:57+00:00",
+  "generated_at": "2026-12-19T02:33:46+00:00",
+  "as_of": "2026-12-19",
+  "data_fetched_at": "2026-12-19T02:33:43+00:00",
   "level": {
     "level": "数据不足",
     "decided_by": [
-      "N1"
+      "N1",
+      "N3",
+      "N4"
     ],
     "insufficient_nodes": [
-      "N1"
+      "N1",
+      "N3",
+      "N4"
     ],
     "watch_unknown_nodes": []
   },
@@ -78,8 +82,8 @@ window.CRISIS_DATA = {
       "trials": null,
       "month_trigger_day": null,
       "prev_hint": null,
-      "status": "ok",
-      "label": "未触发"
+      "status": "insufficient",
+      "label": "数据不足"
     },
     {
       "id": "N4",
@@ -99,8 +103,8 @@ window.CRISIS_DATA = {
       "trials": null,
       "month_trigger_day": null,
       "prev_hint": null,
-      "status": "ok",
-      "label": "未触发"
+      "status": "insufficient",
+      "label": "数据不足"
     },
     {
       "id": "N5",
@@ -185,11 +189,12 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": null,
-      "date": null,
-      "level": null,
-      "label": "数据不足（下载失败）",
-      "missing_reason": "下载失败"
+      "value": 12.055544,
+      "date": "2026-11-01",
+      "level": "ok",
+      "label": "未越线",
+      "missing_reason": null,
+      "fetch_failed": false
     },
     {
       "id": "3",
@@ -207,12 +212,11 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": 11.06767,
-      "date": "2026-07-01",
-      "level": "ok",
-      "label": "未越线",
-      "missing_reason": null,
-      "fetch_failed": false
+      "value": null,
+      "date": null,
+      "level": null,
+      "label": "数据不足（下载失败）",
+      "missing_reason": "下载失败"
     },
     {
       "id": "4",
@@ -230,12 +234,11 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": 4.9,
-      "date": "2026-12-16",
+      "value": null,
+      "date": null,
       "level": null,
-      "label": null,
-      "missing_reason": null,
-      "fetch_failed": false
+      "label": "数据不足（下载失败）",
+      "missing_reason": "下载失败"
     },
     {
       "id": "5",
@@ -253,12 +256,12 @@ window.CRISIS_DATA = {
       "measure_unit": "%",
       "measure_decimals": 1,
       "cumulative": null,
-      "value": 7196.600098,
-      "date": "2026-12-17",
+      "value": 7301.330078,
+      "date": "2026-12-18",
       "level": "ok",
       "label": "未触发",
       "missing_reason": null,
-      "measure": 7.959274,
+      "measure": 6.619833,
       "month_trigger_day": null,
       "fetch_failed": false
     },
@@ -278,12 +281,11 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": -0.433,
-      "date": "2026-12-11",
+      "value": null,
+      "date": null,
       "level": null,
-      "label": null,
-      "missing_reason": null,
-      "fetch_failed": false
+      "label": "数据不足（下载失败）",
+      "missing_reason": "下载失败"
     },
     {
       "id": "7",
@@ -301,12 +303,11 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": 23.77,
-      "date": "2026-12-16",
+      "value": null,
+      "date": null,
       "level": null,
-      "label": null,
-      "missing_reason": null,
-      "fetch_failed": false
+      "label": "数据不足（下载失败）",
+      "missing_reason": "下载失败"
     },
     {
       "id": "8",
@@ -324,12 +325,11 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": 1.65,
-      "date": "2026-12-16",
+      "value": null,
+      "date": null,
       "level": null,
-      "label": null,
-      "missing_reason": null,
-      "fetch_failed": false
+      "label": "数据不足（下载失败）",
+      "missing_reason": "下载失败"
     },
     {
       "id": "9",
@@ -369,12 +369,11 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": 0.59,
-      "date": "2026-12-17",
-      "level": "ok",
-      "label": "未越线",
-      "missing_reason": null,
-      "fetch_failed": false
+      "value": null,
+      "date": null,
+      "level": null,
+      "label": "数据不足（下载失败）",
+      "missing_reason": "下载失败"
     },
     {
       "id": "11",
@@ -392,13 +391,11 @@ window.CRISIS_DATA = {
       "measure_unit": "%",
       "measure_decimals": 1,
       "cumulative": null,
-      "value": 187000.0,
-      "date": "2026-12-12",
-      "level": "ok",
-      "label": "未越线",
-      "missing_reason": null,
-      "measure": 0.0,
-      "fetch_failed": false
+      "value": null,
+      "date": null,
+      "level": null,
+      "label": "数据不足（下载失败）",
+      "missing_reason": "下载失败"
     },
     {
       "id": "12",
@@ -416,12 +413,11 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": -0.03,
-      "date": "2026-11-01",
-      "level": "ok",
-      "label": "未越线",
-      "missing_reason": null,
-      "fetch_failed": false
+      "value": null,
+      "date": null,
+      "level": null,
+      "label": "数据不足（下载失败）",
+      "missing_reason": "下载失败"
     },
     {
       "id": "13",
@@ -461,12 +457,11 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": 33.70173,
-      "date": "2026-11-01",
-      "level": "ok",
-      "label": "未越线",
-      "missing_reason": null,
-      "fetch_failed": false
+      "value": null,
+      "date": null,
+      "level": null,
+      "label": "数据不足（下载失败）",
+      "missing_reason": "下载失败"
     },
     {
       "id": "15",
@@ -484,12 +479,11 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": 30.083009,
-      "date": "2026-11-01",
+      "value": null,
+      "date": null,
       "level": null,
-      "label": null,
-      "missing_reason": null,
-      "fetch_failed": false
+      "label": "数据不足（下载失败）",
+      "missing_reason": "下载失败"
     },
     {
       "id": "16",
@@ -625,8 +619,8 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": -11.88482,
-      "date": "2026-12-17",
+      "value": -12.22615,
+      "date": "2026-12-18",
       "level": null,
       "label": "下跌",
       "missing_reason": null,
@@ -687,16 +681,79 @@ window.CRISIS_DATA = {
   ],
   "fetch_failures": [
     {
-      "id": "2",
-      "name": "融资余额同比",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "id": "USREC",
+      "name": "美国国家经济研究局认定的衰退月份（1 为衰退）",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "kept_previous_file": false,
+      "end": null
+    },
+    {
+      "id": "3",
+      "name": "家庭偿债支出占可支配收入的比例",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "kept_previous_file": false,
+      "end": null
+    },
+    {
+      "id": "4",
+      "name": "美国 10 年期国债收益率",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "kept_previous_file": false,
+      "end": null
+    },
+    {
+      "id": "6",
+      "name": "芝加哥联储金融状况指数",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "kept_previous_file": false,
+      "end": null
+    },
+    {
+      "id": "7",
+      "name": "恐慌指数 VIX",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "kept_previous_file": false,
+      "end": null
+    },
+    {
+      "id": "8",
+      "name": "企业债利差",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "kept_previous_file": false,
+      "end": null
+    },
+    {
+      "id": "10",
+      "name": "长短期利差",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "kept_previous_file": false,
+      "end": null
+    },
+    {
+      "id": "11",
+      "name": "初次申领失业救济人数的四周平均值",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "kept_previous_file": false,
+      "end": null
+    },
+    {
+      "id": "12",
+      "name": "萨姆规则读数",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "kept_previous_file": false,
+      "end": null
+    },
+    {
+      "id": "15",
+      "name": "单月出口额同比",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "kept_previous_file": false,
       "end": null
     }
   ],
   "warnings": [],
   "backtest": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "nodes": [
       {
         "id": "N1",
@@ -708,11 +765,33 @@ window.CRISIS_DATA = {
         ],
         "rule": "3 项里至少 2 项偏高",
         "data_start": "1881-01-01",
-        "judged_start": "2010-01",
-        "judged_end": "2012-11",
-        "rounds": [],
-        "round_count": 0,
-        "unknown_start_count": 0
+        "judged_start": "2004-04",
+        "judged_end": "2026-09",
+        "rounds": [
+          {
+            "start": "2004-04",
+            "visible": "2004-05-25",
+            "end": "2007-10",
+            "close": "2009-02",
+            "unknown_start": true
+          },
+          {
+            "start": "2010-03",
+            "visible": "2010-04-25",
+            "end": "2011-05",
+            "close": "2012-06",
+            "unknown_start": false
+          },
+          {
+            "start": "2013-07",
+            "visible": "2013-08-25",
+            "end": "2026-09",
+            "close": null,
+            "unknown_start": false
+          }
+        ],
+        "round_count": 3,
+        "unknown_start_count": 1
       },
       {
         "id": "N2",
@@ -855,394 +934,16 @@ window.CRISIS_DATA = {
           "12"
         ],
         "rule": "萨姆规则读数达到 0.5",
-        "data_start": "1959-12-01",
-        "judged_start": "1959-12",
-        "judged_end": "2026-11",
+        "data_start": null,
+        "judged_start": null,
+        "judged_end": null,
         "event_source": "USREC",
-        "events": [
-          {
-            "start": "1854-12",
-            "visible": "1854-12-31",
-            "end": "1854-12",
-            "close": "1855-01",
-            "unknown_start": true
-          },
-          {
-            "start": "1857-07",
-            "visible": "1857-07-31",
-            "end": "1858-12",
-            "close": "1859-01",
-            "unknown_start": false
-          },
-          {
-            "start": "1860-11",
-            "visible": "1860-11-30",
-            "end": "1861-06",
-            "close": "1861-07",
-            "unknown_start": false
-          },
-          {
-            "start": "1865-05",
-            "visible": "1865-05-31",
-            "end": "1867-12",
-            "close": "1868-01",
-            "unknown_start": false
-          },
-          {
-            "start": "1869-07",
-            "visible": "1869-07-31",
-            "end": "1870-12",
-            "close": "1871-01",
-            "unknown_start": false
-          },
-          {
-            "start": "1873-11",
-            "visible": "1873-11-30",
-            "end": "1879-03",
-            "close": "1879-04",
-            "unknown_start": false
-          },
-          {
-            "start": "1882-04",
-            "visible": "1882-04-30",
-            "end": "1885-05",
-            "close": "1885-06",
-            "unknown_start": false
-          },
-          {
-            "start": "1887-04",
-            "visible": "1887-04-30",
-            "end": "1888-04",
-            "close": "1888-05",
-            "unknown_start": false
-          },
-          {
-            "start": "1890-08",
-            "visible": "1890-08-31",
-            "end": "1891-05",
-            "close": "1891-06",
-            "unknown_start": false
-          },
-          {
-            "start": "1893-02",
-            "visible": "1893-02-28",
-            "end": "1894-06",
-            "close": "1894-07",
-            "unknown_start": false
-          },
-          {
-            "start": "1896-01",
-            "visible": "1896-01-31",
-            "end": "1897-06",
-            "close": "1897-07",
-            "unknown_start": false
-          },
-          {
-            "start": "1899-07",
-            "visible": "1899-07-31",
-            "end": "1900-12",
-            "close": "1901-01",
-            "unknown_start": false
-          },
-          {
-            "start": "1902-10",
-            "visible": "1902-10-31",
-            "end": "1904-08",
-            "close": "1904-09",
-            "unknown_start": false
-          },
-          {
-            "start": "1907-06",
-            "visible": "1907-06-30",
-            "end": "1908-06",
-            "close": "1908-07",
-            "unknown_start": false
-          },
-          {
-            "start": "1910-02",
-            "visible": "1910-02-28",
-            "end": "1912-01",
-            "close": "1912-02",
-            "unknown_start": false
-          },
-          {
-            "start": "1913-02",
-            "visible": "1913-02-28",
-            "end": "1914-12",
-            "close": "1915-01",
-            "unknown_start": false
-          },
-          {
-            "start": "1918-09",
-            "visible": "1918-09-30",
-            "end": "1919-03",
-            "close": "1919-04",
-            "unknown_start": false
-          },
-          {
-            "start": "1920-02",
-            "visible": "1920-02-29",
-            "end": "1921-07",
-            "close": "1921-08",
-            "unknown_start": false
-          },
-          {
-            "start": "1923-06",
-            "visible": "1923-06-30",
-            "end": "1924-07",
-            "close": "1924-08",
-            "unknown_start": false
-          },
-          {
-            "start": "1926-11",
-            "visible": "1926-11-30",
-            "end": "1927-11",
-            "close": "1927-12",
-            "unknown_start": false
-          },
-          {
-            "start": "1929-09",
-            "visible": "1929-09-30",
-            "end": "1933-03",
-            "close": "1933-04",
-            "unknown_start": false
-          },
-          {
-            "start": "1937-06",
-            "visible": "1937-06-30",
-            "end": "1938-06",
-            "close": "1938-07",
-            "unknown_start": false
-          },
-          {
-            "start": "1945-03",
-            "visible": "1945-03-31",
-            "end": "1945-10",
-            "close": "1945-11",
-            "unknown_start": false
-          },
-          {
-            "start": "1948-12",
-            "visible": "1948-12-31",
-            "end": "1949-10",
-            "close": "1949-11",
-            "unknown_start": false
-          },
-          {
-            "start": "1953-08",
-            "visible": "1953-08-31",
-            "end": "1954-05",
-            "close": "1954-06",
-            "unknown_start": false
-          },
-          {
-            "start": "1957-09",
-            "visible": "1957-09-30",
-            "end": "1958-04",
-            "close": "1958-05",
-            "unknown_start": false
-          },
-          {
-            "start": "1960-05",
-            "visible": "1960-05-31",
-            "end": "1961-02",
-            "close": "1961-03",
-            "unknown_start": false
-          },
-          {
-            "start": "1970-01",
-            "visible": "1970-01-31",
-            "end": "1970-11",
-            "close": "1970-12",
-            "unknown_start": false
-          },
-          {
-            "start": "1973-12",
-            "visible": "1973-12-31",
-            "end": "1975-03",
-            "close": "1975-04",
-            "unknown_start": false
-          },
-          {
-            "start": "1980-02",
-            "visible": "1980-02-29",
-            "end": "1980-07",
-            "close": "1980-08",
-            "unknown_start": false
-          },
-          {
-            "start": "1981-08",
-            "visible": "1981-08-31",
-            "end": "1982-11",
-            "close": "1982-12",
-            "unknown_start": false
-          },
-          {
-            "start": "1990-08",
-            "visible": "1990-08-31",
-            "end": "1991-03",
-            "close": "1991-04",
-            "unknown_start": false
-          },
-          {
-            "start": "2001-04",
-            "visible": "2001-04-30",
-            "end": "2001-11",
-            "close": "2001-12",
-            "unknown_start": false
-          },
-          {
-            "start": "2008-01",
-            "visible": "2008-01-31",
-            "end": "2009-06",
-            "close": "2009-07",
-            "unknown_start": false
-          },
-          {
-            "start": "2020-03",
-            "visible": "2020-03-31",
-            "end": "2020-04",
-            "close": "2020-05",
-            "unknown_start": false
-          }
-        ],
-        "summary": {
-          "提前命中": 1,
-          "同期或滞后确认": 8,
-          "误报": 2,
-          "待观察": 0,
-          "起点未知": 1
-        },
-        "rounds": [
-          {
-            "start": "1959-12",
-            "visible": "1960-01-10",
-            "end": "1960-01",
-            "close": "1960-07",
-            "unknown_start": true,
-            "category": null,
-            "in_recession": false
-          },
-          {
-            "start": "1960-08",
-            "visible": "1960-09-10",
-            "end": "1961-11",
-            "close": "1962-05",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "1960-05",
-            "lag_months": 4,
-            "in_recession": true
-          },
-          {
-            "start": "1969-10",
-            "visible": "1969-11-10",
-            "end": "1971-10",
-            "close": "1972-04",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "1970-01",
-            "lead_months": 2,
-            "in_recession": false
-          },
-          {
-            "start": "1974-03",
-            "visible": "1974-04-10",
-            "end": "1976-01",
-            "close": "1976-07",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "1973-12",
-            "lag_months": 4,
-            "in_recession": true
-          },
-          {
-            "start": "1976-11",
-            "visible": "1976-12-10",
-            "end": "1976-11",
-            "close": "1977-05",
-            "unknown_start": false,
-            "category": "误报",
-            "in_recession": false
-          },
-          {
-            "start": "1980-04",
-            "visible": "1980-05-10",
-            "end": "1981-04",
-            "close": "1981-10",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "1980-02",
-            "lag_months": 3,
-            "in_recession": true
-          },
-          {
-            "start": "1981-11",
-            "visible": "1981-12-10",
-            "end": "1983-06",
-            "close": "1983-12",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "1981-08",
-            "lag_months": 4,
-            "in_recession": true
-          },
-          {
-            "start": "1990-11",
-            "visible": "1990-12-10",
-            "end": "1992-11",
-            "close": "1993-05",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "1990-08",
-            "lag_months": 4,
-            "in_recession": true
-          },
-          {
-            "start": "2001-06",
-            "visible": "2001-07-10",
-            "end": "2002-10",
-            "close": "2003-04",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "2001-04",
-            "lag_months": 3,
-            "in_recession": true
-          },
-          {
-            "start": "2008-04",
-            "visible": "2008-05-10",
-            "end": "2010-05",
-            "close": "2010-11",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "2008-01",
-            "lag_months": 4,
-            "in_recession": true
-          },
-          {
-            "start": "2020-04",
-            "visible": "2020-05-10",
-            "end": "2021-03",
-            "close": "2021-09",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "2020-03",
-            "lag_months": 2,
-            "in_recession": true
-          },
-          {
-            "start": "2024-07",
-            "visible": "2024-08-10",
-            "end": "2024-09",
-            "close": "2025-03",
-            "unknown_start": false,
-            "category": "误报",
-            "in_recession": false
-          }
-        ],
-        "round_count": 12,
-        "unknown_start_count": 1
+        "events": null,
+        "summary": null,
+        "unclassified_reason": "对照数据缺失，没有分类",
+        "rounds": [],
+        "round_count": 0,
+        "unknown_start_count": 0
       },
       {
         "id": "N4",
@@ -1251,68 +952,11 @@ window.CRISIS_DATA = {
           "14"
         ],
         "rule": "出口额三个月合计同比为负，以 1 月结尾的窗口不判断",
-        "data_start": "1993-03-01",
-        "judged_start": "1993-03",
-        "judged_end": "2026-11",
-        "rounds": [
-          {
-            "start": "1993-08",
-            "visible": "1993-09-20",
-            "end": "1993-08",
-            "close": "1994-03",
-            "unknown_start": false
-          },
-          {
-            "start": "1996-02",
-            "visible": "1996-03-20",
-            "end": "1996-08",
-            "close": "1997-03",
-            "unknown_start": false
-          },
-          {
-            "start": "1998-09",
-            "visible": "1998-10-20",
-            "end": "1999-06",
-            "close": "1999-12",
-            "unknown_start": false
-          },
-          {
-            "start": "2009-02",
-            "visible": "2009-03-20",
-            "end": "2009-11",
-            "close": "2010-06",
-            "unknown_start": false
-          },
-          {
-            "start": "2014-03",
-            "visible": "2014-04-20",
-            "end": "2014-04",
-            "close": "2014-10",
-            "unknown_start": false
-          },
-          {
-            "start": "2015-05",
-            "visible": "2015-06-20",
-            "end": "2017-02",
-            "close": "2017-08",
-            "unknown_start": false
-          },
-          {
-            "start": "2019-02",
-            "visible": "2019-03-20",
-            "end": "2020-06",
-            "close": "2020-12",
-            "unknown_start": false
-          },
-          {
-            "start": "2022-11",
-            "visible": "2022-12-20",
-            "end": "2024-05",
-            "close": "2024-11",
-            "unknown_start": false
-          }
-        ],
-        "round_count": 8,
+        "data_start": null,
+        "judged_start": null,
+        "judged_end": null,
+        "rounds": [],
+        "round_count": 0,
         "unknown_start_count": 0
       },
       {
@@ -1537,9 +1181,86 @@ window.CRISIS_DATA = {
         "name": "2 融资余额同比 偏高",
         "against": "N2",
         "window_months": 24,
-        "judged_start": null,
-        "rounds": [],
-        "summary": null
+        "judged_start": "2003-01",
+        "rounds": [
+          {
+            "start": "2004-04",
+            "visible": "2004-05-25",
+            "end": "2004-04",
+            "close": "2004-10",
+            "unknown_start": false,
+            "category": "误报"
+          },
+          {
+            "start": "2007-05",
+            "visible": "2007-06-25",
+            "end": "2007-10",
+            "close": "2008-04",
+            "unknown_start": false,
+            "category": "提前命中",
+            "event_start": "2008-07",
+            "lead_months": 13
+          },
+          {
+            "start": "2010-02",
+            "visible": "2010-03-25",
+            "end": "2010-04",
+            "close": "2010-10",
+            "unknown_start": false,
+            "category": "同期或滞后确认",
+            "event_start": "2008-07",
+            "lag_months": 20
+          },
+          {
+            "start": "2011-02",
+            "visible": "2011-03-25",
+            "end": "2011-05",
+            "close": "2011-11",
+            "unknown_start": false,
+            "category": "误报"
+          },
+          {
+            "start": "2013-07",
+            "visible": "2013-08-25",
+            "end": "2013-12",
+            "close": "2014-06",
+            "unknown_start": false,
+            "category": "误报"
+          },
+          {
+            "start": "2020-11",
+            "visible": "2020-12-25",
+            "end": "2021-10",
+            "close": "2022-04",
+            "unknown_start": false,
+            "category": "提前命中",
+            "event_start": "2022-06",
+            "lead_months": 18
+          },
+          {
+            "start": "2024-10",
+            "visible": "2024-11-25",
+            "end": "2025-01",
+            "close": "2025-07",
+            "unknown_start": false,
+            "category": "误报"
+          },
+          {
+            "start": "2025-08",
+            "visible": "2025-09-25",
+            "end": "2026-09",
+            "close": null,
+            "unknown_start": false,
+            "category": "待观察"
+          }
+        ],
+        "summary": {
+          "提前命中": 2,
+          "同期或滞后确认": 1,
+          "误报": 4,
+          "待观察": 1,
+          "起点未知": 0
+        }
       },
       {
         "node": "N1",
@@ -1548,15 +1269,9 @@ window.CRISIS_DATA = {
         "name": "3 家庭偿债支出占可支配收入的比例 偏高",
         "against": "N2",
         "window_months": 24,
-        "judged_start": "2010-01",
+        "judged_start": null,
         "rounds": [],
-        "summary": {
-          "提前命中": 0,
-          "同期或滞后确认": 0,
-          "误报": 0,
-          "待观察": 0,
-          "起点未知": 0
-        }
+        "summary": null
       },
       {
         "node": "N1",
@@ -1565,14 +1280,39 @@ window.CRISIS_DATA = {
         "name": "N1“已出现”：3 项里至少 2 项偏高",
         "against": "N2",
         "window_months": 24,
-        "judged_start": "2010-01",
-        "rounds": [],
+        "judged_start": "2004-04",
+        "rounds": [
+          {
+            "start": "2004-04",
+            "visible": "2004-05-25",
+            "end": "2007-10",
+            "close": "2009-02",
+            "unknown_start": true,
+            "category": null
+          },
+          {
+            "start": "2010-03",
+            "visible": "2010-04-25",
+            "end": "2011-05",
+            "close": "2012-06",
+            "unknown_start": false,
+            "category": "误报"
+          },
+          {
+            "start": "2013-07",
+            "visible": "2013-08-25",
+            "end": "2026-09",
+            "close": null,
+            "unknown_start": false,
+            "category": "误报"
+          }
+        ],
         "summary": {
           "提前命中": 0,
           "同期或滞后确认": 0,
-          "误报": 0,
+          "误报": 2,
           "待观察": 0,
-          "起点未知": 0
+          "起点未知": 1
         }
       },
       {
@@ -2004,82 +1744,9 @@ window.CRISIS_DATA = {
         "name": "10 长短期利差 越线",
         "against": "N3",
         "window_months": 24,
-        "judged_start": "1982-01",
-        "rounds": [
-          {
-            "start": "1982-02",
-            "visible": "1982-02-02",
-            "end": "1982-02",
-            "close": "1982-08",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "1981-08",
-            "lag_months": 6
-          },
-          {
-            "start": "1989-03",
-            "visible": "1989-03-28",
-            "end": "1989-12",
-            "close": "1990-06",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "1990-08",
-            "lead_months": 17
-          },
-          {
-            "start": "1998-09",
-            "visible": "1998-09-11",
-            "end": "1998-10",
-            "close": "1999-04",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2000-04",
-            "visible": "2000-04-08",
-            "end": "2001-02",
-            "close": "2001-08",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2001-04",
-            "lead_months": 12
-          },
-          {
-            "start": "2006-01",
-            "visible": "2006-01-18",
-            "end": "2007-08",
-            "close": "2008-02",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2008-01",
-            "lead_months": 24
-          },
-          {
-            "start": "2019-03",
-            "visible": "2019-03-23",
-            "end": "2020-03",
-            "close": "2020-09",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2020-03",
-            "lead_months": 12
-          },
-          {
-            "start": "2022-10",
-            "visible": "2022-10-19",
-            "end": "2025-10",
-            "close": "2026-04",
-            "unknown_start": false,
-            "category": "误报"
-          }
-        ],
-        "summary": {
-          "提前命中": 4,
-          "同期或滞后确认": 1,
-          "误报": 2,
-          "待观察": 0,
-          "起点未知": 0
-        }
+        "judged_start": null,
+        "rounds": [],
+        "summary": null
       },
       {
         "node": "N3",
@@ -2088,154 +1755,9 @@ window.CRISIS_DATA = {
         "name": "11 初次申领失业救济人数的四周平均值 越线",
         "against": "N3",
         "window_months": 12,
-        "judged_start": "1968-01",
-        "rounds": [
-          {
-            "start": "1969-12",
-            "visible": "1970-01-03",
-            "end": "1971-01",
-            "close": "1971-07",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "1970-01",
-            "lag_months": 0
-          },
-          {
-            "start": "1972-07",
-            "visible": "1972-07-22",
-            "end": "1972-07",
-            "close": "1973-01",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "1973-12",
-            "visible": "1973-12-29",
-            "end": "1975-09",
-            "close": "1976-03",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "1973-12",
-            "lag_months": 0
-          },
-          {
-            "start": "1977-02",
-            "visible": "1977-02-12",
-            "end": "1977-02",
-            "close": "1977-08",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "1979-04",
-            "visible": "1979-04-14",
-            "end": "1980-09",
-            "close": "1981-03",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "1980-02",
-            "lead_months": 10
-          },
-          {
-            "start": "1981-10",
-            "visible": "1981-10-17",
-            "end": "1982-11",
-            "close": "1983-05",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "1981-08",
-            "lag_months": 2
-          },
-          {
-            "start": "1984-10",
-            "visible": "1984-10-27",
-            "end": "1984-11",
-            "close": "1985-05",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "1989-10",
-            "visible": "1989-10-14",
-            "end": "1990-02",
-            "close": "1990-08",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "1990-08",
-            "lead_months": 10
-          },
-          {
-            "start": "1990-10",
-            "visible": "1990-10-20",
-            "end": "1991-06",
-            "close": "1991-12",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "1990-08",
-            "lag_months": 2
-          },
-          {
-            "start": "2000-11",
-            "visible": "2000-11-25",
-            "end": "2002-01",
-            "close": "2002-07",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2001-04",
-            "lead_months": 5
-          },
-          {
-            "start": "2005-09",
-            "visible": "2005-10-01",
-            "end": "2005-10",
-            "close": "2006-04",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2008-03",
-            "visible": "2008-04-05",
-            "end": "2009-09",
-            "close": "2010-03",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "2008-01",
-            "lag_months": 3
-          },
-          {
-            "start": "2017-09",
-            "visible": "2017-09-30",
-            "end": "2017-09",
-            "close": "2018-03",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2020-03",
-            "visible": "2020-03-28",
-            "end": "2021-03",
-            "close": "2021-09",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "2020-03",
-            "lag_months": 0
-          },
-          {
-            "start": "2023-06",
-            "visible": "2023-06-17",
-            "end": "2023-08",
-            "close": "2024-02",
-            "unknown_start": false,
-            "category": "误报"
-          }
-        ],
-        "summary": {
-          "提前命中": 3,
-          "同期或滞后确认": 6,
-          "误报": 6,
-          "待观察": 0,
-          "起点未知": 0
-        }
+        "judged_start": null,
+        "rounds": [],
+        "summary": null
       },
       {
         "node": "N3",
@@ -2244,54 +1766,10 @@ window.CRISIS_DATA = {
         "name": "N3“有苗头”：长短期利差、申领失业救济人数两项同时越线",
         "against": "N3",
         "window_months": 12,
-        "judged_start": "1982-01",
-        "rounds": [
-          {
-            "start": "1989-10",
-            "visible": "1989-11-10",
-            "end": "1989-12",
-            "close": "1990-06",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "1990-08",
-            "lead_months": 9
-          },
-          {
-            "start": "2000-11",
-            "visible": "2000-12-10",
-            "end": "2001-02",
-            "close": "2001-08",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2001-04",
-            "lead_months": 4
-          },
-          {
-            "start": "2020-03",
-            "visible": "2020-04-10",
-            "end": "2020-03",
-            "close": "2020-09",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "2020-03",
-            "lag_months": 1
-          },
-          {
-            "start": "2023-06",
-            "visible": "2023-07-10",
-            "end": "2023-08",
-            "close": "2024-02",
-            "unknown_start": false,
-            "category": "误报"
-          }
-        ],
-        "summary": {
-          "提前命中": 2,
-          "同期或滞后确认": 1,
-          "误报": 1,
-          "待观察": 0,
-          "起点未知": 0
-        }
+        "judged_start": null,
+        "rounds": [],
+        "summary": null,
+        "unclassified_reason": "对照数据缺失，没有分类"
       },
       {
         "node": "N4",
@@ -2307,63 +1785,46 @@ window.CRISIS_DATA = {
             "visible": "2011-09-04",
             "end": "2013-06",
             "close": "2013-12",
-            "unknown_start": false,
-            "category": "误报"
+            "unknown_start": false
           },
           {
             "start": "2014-02",
             "visible": "2014-03-04",
             "end": "2014-02",
             "close": "2014-08",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "2014-03",
-            "lag_months": 0
+            "unknown_start": false
           },
           {
             "start": "2014-11",
             "visible": "2014-12-04",
             "end": "2016-02",
             "close": "2016-08",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2015-05",
-            "lead_months": 5
+            "unknown_start": false
           },
           {
             "start": "2018-09",
             "visible": "2018-10-04",
             "end": "2020-06",
             "close": "2020-12",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2019-02",
-            "lead_months": 4
+            "unknown_start": false
           },
           {
             "start": "2021-07",
             "visible": "2021-08-04",
             "end": "2024-02",
             "close": "2024-08",
-            "unknown_start": false,
-            "category": "误报"
+            "unknown_start": false
           },
           {
             "start": "2025-01",
             "visible": "2025-02-04",
             "end": "2026-02",
             "close": "2026-08",
-            "unknown_start": false,
-            "category": "误报"
+            "unknown_start": false
           }
         ],
-        "summary": {
-          "提前命中": 2,
-          "同期或滞后确认": 1,
-          "误报": 3,
-          "待观察": 0,
-          "起点未知": 0
-        }
+        "summary": null,
+        "unclassified_reason": "对照数据缺失，没有分类"
       },
       {
         "node": "N4",
@@ -2372,90 +1833,10 @@ window.CRISIS_DATA = {
         "name": "N4“有苗头”：制造业 PMI 新出口订单越线",
         "against": "N4",
         "window_months": 12,
-        "judged_start": "2010-02",
-        "rounds": [
-          {
-            "start": "2011-08",
-            "visible": "2011-09-20",
-            "end": "2013-06",
-            "close": "2013-12",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2014-02",
-            "visible": "2014-03-20",
-            "end": "2014-02",
-            "close": "2014-08",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "2014-03",
-            "lag_months": 0
-          },
-          {
-            "start": "2014-11",
-            "visible": "2014-12-20",
-            "end": "2015-04",
-            "close": "2015-10",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2015-05",
-            "lead_months": 5
-          },
-          {
-            "start": "2018-09",
-            "visible": "2018-10-20",
-            "end": "2019-08",
-            "close": "2020-03",
-            "unknown_start": false,
-            "category": "提前命中",
-            "event_start": "2019-02",
-            "lead_months": 4
-          },
-          {
-            "start": "2021-07",
-            "visible": "2021-08-20",
-            "end": "2022-09",
-            "close": "2023-04",
-            "unknown_start": false,
-            "category": "误报"
-          },
-          {
-            "start": "2023-05",
-            "visible": "2023-06-20",
-            "end": "2023-05",
-            "close": "2023-11",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "2022-11",
-            "lag_months": 7
-          },
-          {
-            "start": "2024-02",
-            "visible": "2024-03-20",
-            "end": "2024-02",
-            "close": "2024-08",
-            "unknown_start": false,
-            "category": "同期或滞后确认",
-            "event_start": "2022-11",
-            "lag_months": 16
-          },
-          {
-            "start": "2025-04",
-            "visible": "2025-05-20",
-            "end": "2026-02",
-            "close": "2026-08",
-            "unknown_start": false,
-            "category": "误报"
-          }
-        ],
-        "summary": {
-          "提前命中": 2,
-          "同期或滞后确认": 3,
-          "误报": 3,
-          "待观察": 0,
-          "起点未知": 0
-        }
+        "judged_start": null,
+        "rounds": [],
+        "summary": null,
+        "unclassified_reason": "对照数据缺失，没有分类"
       },
       {
         "node": "N5",
@@ -2535,118 +1916,11 @@ window.CRISIS_DATA = {
     "n4_rule_comparison": [
       {
         "rule": "出口额三个月合计同比为负，以 1 月结尾的窗口不判断",
-        "rounds": [
-          {
-            "start": "1993-08",
-            "visible": "1993-09-20",
-            "end": "1993-08",
-            "close": "1994-03",
-            "unknown_start": false
-          },
-          {
-            "start": "1996-02",
-            "visible": "1996-03-20",
-            "end": "1996-08",
-            "close": "1997-03",
-            "unknown_start": false
-          },
-          {
-            "start": "1998-09",
-            "visible": "1998-10-20",
-            "end": "1999-06",
-            "close": "1999-12",
-            "unknown_start": false
-          },
-          {
-            "start": "2009-02",
-            "visible": "2009-03-20",
-            "end": "2009-11",
-            "close": "2010-06",
-            "unknown_start": false
-          },
-          {
-            "start": "2014-03",
-            "visible": "2014-04-20",
-            "end": "2014-04",
-            "close": "2014-10",
-            "unknown_start": false
-          },
-          {
-            "start": "2015-05",
-            "visible": "2015-06-20",
-            "end": "2017-02",
-            "close": "2017-08",
-            "unknown_start": false
-          },
-          {
-            "start": "2019-02",
-            "visible": "2019-03-20",
-            "end": "2020-06",
-            "close": "2020-12",
-            "unknown_start": false
-          },
-          {
-            "start": "2022-11",
-            "visible": "2022-12-20",
-            "end": "2024-05",
-            "close": "2024-11",
-            "unknown_start": false
-          }
-        ]
+        "rounds": []
       },
       {
         "rule": "单月出口额连续 2 个月同比下降",
-        "rounds": [
-          {
-            "start": "1995-12",
-            "visible": "1996-01-20",
-            "end": "1996-06",
-            "close": "1996-12",
-            "unknown_start": false
-          },
-          {
-            "start": "1998-09",
-            "visible": "1998-10-20",
-            "end": "1999-04",
-            "close": "1999-10",
-            "unknown_start": false
-          },
-          {
-            "start": "2008-12",
-            "visible": "2009-01-20",
-            "end": "2009-11",
-            "close": "2010-05",
-            "unknown_start": false
-          },
-          {
-            "start": "2014-03",
-            "visible": "2014-04-20",
-            "end": "2014-03",
-            "close": "2014-09",
-            "unknown_start": false
-          },
-          {
-            "start": "2015-04",
-            "visible": "2015-05-20",
-            "end": "2016-12",
-            "close": "2017-06",
-            "unknown_start": false
-          },
-          {
-            "start": "2019-09",
-            "visible": "2019-10-20",
-            "end": "2020-03",
-            "close": "2020-09",
-            "unknown_start": false
-          },
-          {
-            "start": "2022-11",
-            "visible": "2022-12-20",
-            "end": "2024-04",
-            "close": "2024-10",
-            "unknown_start": false
-          }
-        ]
+        "rounds": []
       }
     ],
     "cases": [
@@ -2656,7 +1930,7 @@ window.CRISIS_DATA = {
           "N3"
         ],
         "window_months": 24,
-        "next_judged_start": "1959-12",
+        "next_judged_start": null,
         "items": [
           {
             "prev_start": "1929-10",
@@ -2696,70 +1970,52 @@ window.CRISIS_DATA = {
           {
             "prev_start": "1962-05",
             "prev_visible": "1962-05-29",
-            "label": "未触发"
+            "label": "数据不足"
           },
           {
             "prev_start": "1966-08",
             "prev_visible": "1966-08-30",
-            "label": "未触发"
+            "label": "数据不足"
           },
           {
             "prev_start": "1970-04",
             "prev_visible": "1970-04-23",
-            "label": "下一步先触发",
-            "next_start": "1969-10",
-            "next_visible": "1969-11-10",
-            "months": 6
+            "label": "数据不足"
           },
           {
             "prev_start": "1973-11",
             "prev_visible": "1973-11-28",
-            "label": "之后触发",
-            "next_start": "1974-03",
-            "next_visible": "1974-04-10",
-            "months": 4
+            "label": "数据不足"
           },
           {
             "prev_start": "1982-03",
             "prev_visible": "1982-03-06",
-            "label": "下一步先触发",
-            "next_start": "1981-11",
-            "next_visible": "1981-12-10",
-            "months": 4
+            "label": "数据不足"
           },
           {
             "prev_start": "1987-10",
             "prev_visible": "1987-10-20",
-            "label": "未触发"
+            "label": "数据不足"
           },
           {
             "prev_start": "2001-03",
             "prev_visible": "2001-03-13",
-            "label": "之后触发",
-            "next_start": "2001-06",
-            "next_visible": "2001-07-10",
-            "months": 3
+            "label": "数据不足"
           },
           {
             "prev_start": "2008-07",
             "prev_visible": "2008-07-10",
-            "label": "下一步先触发",
-            "next_start": "2008-04",
-            "next_visible": "2008-05-10",
-            "months": 3
+            "label": "数据不足"
           },
           {
             "prev_start": "2020-03",
             "prev_visible": "2020-03-13",
-            "label": "之后触发",
-            "next_start": "2020-04",
-            "next_visible": "2020-05-10",
-            "months": 1
+            "label": "数据不足"
           },
           {
             "prev_start": "2022-06",
             "prev_visible": "2022-06-14",
-            "label": "未触发"
+            "label": "数据不足"
           }
         ],
         "manual": []
@@ -2770,73 +2026,8 @@ window.CRISIS_DATA = {
           "N4"
         ],
         "window_months": 24,
-        "next_judged_start": "1993-03",
-        "items": [
-          {
-            "prev_start": "1960-08",
-            "prev_visible": "1960-09-10",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "1969-10",
-            "prev_visible": "1969-11-10",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "1974-03",
-            "prev_visible": "1974-04-10",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "1976-11",
-            "prev_visible": "1976-12-10",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "1980-04",
-            "prev_visible": "1980-05-10",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "1981-11",
-            "prev_visible": "1981-12-10",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "1990-11",
-            "prev_visible": "1990-12-10",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "2001-06",
-            "prev_visible": "2001-07-10",
-            "label": "未触发"
-          },
-          {
-            "prev_start": "2008-04",
-            "prev_visible": "2008-05-10",
-            "label": "之后触发",
-            "next_start": "2009-02",
-            "next_visible": "2009-03-20",
-            "months": 10
-          },
-          {
-            "prev_start": "2020-04",
-            "prev_visible": "2020-05-10",
-            "label": "下一步先触发",
-            "next_start": "2019-02",
-            "next_visible": "2019-03-20",
-            "months": 14
-          },
-          {
-            "prev_start": "2024-07",
-            "prev_visible": "2024-08-10",
-            "label": "下一步先触发",
-            "next_start": "2022-11",
-            "next_visible": "2022-12-20",
-            "months": 20
-          }
-        ],
+        "next_judged_start": null,
+        "items": [],
         "manual": []
       },
       {
@@ -2846,54 +2037,7 @@ window.CRISIS_DATA = {
         ],
         "window_months": 24,
         "next_judged_start": "2019-01",
-        "items": [
-          {
-            "prev_start": "1993-08",
-            "prev_visible": "1993-09-20",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "1996-02",
-            "prev_visible": "1996-03-20",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "1998-09",
-            "prev_visible": "1998-10-20",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "2009-02",
-            "prev_visible": "2009-03-20",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "2014-03",
-            "prev_visible": "2014-04-20",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "2015-05",
-            "prev_visible": "2015-06-20",
-            "label": "数据不足"
-          },
-          {
-            "prev_start": "2019-02",
-            "prev_visible": "2019-03-20",
-            "label": "之后触发",
-            "next_start": "2020-03",
-            "next_visible": "2020-04-20",
-            "months": 13
-          },
-          {
-            "prev_start": "2022-11",
-            "prev_visible": "2022-12-20",
-            "label": "下一步先触发",
-            "next_start": "2022-04",
-            "next_visible": "2022-05-20",
-            "months": 7
-          }
-        ],
+        "items": [],
         "manual": [
           {
             "id": "2009-migrant-workers",
@@ -2944,9 +2088,17 @@ window.CRISIS_DATA = {
         "nodes": [
           {
             "node": "N1",
-            "status": "数据不足",
-            "judged_start": "2010-01",
-            "rounds": []
+            "status": "有数据",
+            "judged_start": "2004-04",
+            "rounds": [
+              {
+                "start": "2004-04",
+                "visible": "2004-05-25",
+                "end": "2007-10",
+                "close": "2009-02",
+                "unknown_start": true
+              }
+            ]
           },
           {
             "node": "N2",
@@ -2964,31 +2116,15 @@ window.CRISIS_DATA = {
           },
           {
             "node": "N3",
-            "status": "有数据",
-            "judged_start": "1959-12",
-            "rounds": [
-              {
-                "start": "2008-04",
-                "visible": "2008-05-10",
-                "end": "2010-05",
-                "close": "2010-11",
-                "unknown_start": false
-              }
-            ]
+            "status": "数据不足",
+            "judged_start": null,
+            "rounds": []
           },
           {
             "node": "N4",
-            "status": "有数据",
-            "judged_start": "1993-03",
-            "rounds": [
-              {
-                "start": "2009-02",
-                "visible": "2009-03-20",
-                "end": "2009-11",
-                "close": "2010-06",
-                "unknown_start": false
-              }
-            ]
+            "status": "数据不足",
+            "judged_start": null,
+            "rounds": []
           },
           {
             "node": "N5",
@@ -3007,15 +2143,23 @@ window.CRISIS_DATA = {
     ],
     "skipped": [
       {
-        "what": "2 融资余额同比",
+        "what": "3 家庭偿债支出占可支配收入的比例",
         "reason": "没有原始数据文件，N1 的“已出现”条件里这一项按缺失计算"
       },
       {
-        "what": "12 萨姆规则读数 的 2025-10",
-        "reason": "这些月份没有数据，按不判断处理"
+        "what": "N3 美国经济衰退 的触发规则",
+        "reason": "主指标没有原始数据文件，不统计轮次"
       },
       {
-        "what": "2 融资余额同比 偏高",
+        "what": "N4 中国出口走弱 的触发规则",
+        "reason": "主指标没有原始数据文件，不统计轮次"
+      },
+      {
+        "what": "USREC 美国衰退月份",
+        "reason": "没有原始数据文件，N3 不做分类"
+      },
+      {
+        "what": "3 家庭偿债支出占可支配收入的比例 偏高",
         "reason": "没有原始数据文件，不做分类统计"
       },
       {
@@ -3023,8 +2167,44 @@ window.CRISIS_DATA = {
         "reason": "N1 是状态，没有自己的事件，方案只要求它的 3 项和“已出现”条件做分类统计"
       },
       {
-        "what": "N3→N4 案例：N3 始于 1959-12 的一轮",
-        "reason": "这一轮是历史第一条数据就满足，起点未知，不列案例"
+        "what": "10 长短期利差 越线",
+        "reason": "没有原始数据文件，不做分类统计"
+      },
+      {
+        "what": "11 初次申领失业救济人数的四周平均值 越线",
+        "reason": "没有原始数据文件，不做分类统计"
+      },
+      {
+        "what": "10 长短期利差",
+        "reason": "没有原始数据文件，N3 的“有苗头”条件里这一项按缺失计算"
+      },
+      {
+        "what": "11 初次申领失业救济人数的四周平均值",
+        "reason": "没有原始数据文件，N3 的“有苗头”条件里这一项按缺失计算"
+      },
+      {
+        "what": "12 萨姆规则读数",
+        "reason": "没有原始数据文件，N3 的“有苗头”条件里这一项按缺失计算"
+      },
+      {
+        "what": "N3“有苗头”：长短期利差、申领失业救济人数两项同时越线",
+        "reason": "对照的 N3 事件数据缺失，没有分类"
+      },
+      {
+        "what": "16 制造业 PMI 新出口订单指数 偏低",
+        "reason": "对照的 N4 事件数据缺失，没有分类"
+      },
+      {
+        "what": "14 出口额三个月合计同比",
+        "reason": "没有原始数据文件，N4 的“有苗头”条件里这一项按缺失计算"
+      },
+      {
+        "what": "N4“有苗头”：制造业 PMI 新出口订单越线",
+        "reason": "对照的 N4 事件数据缺失，没有分类"
+      },
+      {
+        "what": "N4 对照规则：单月出口额连续 2 个月同比下降",
+        "reason": "没有原始数据文件，不统计轮次"
       }
     ]
   }
