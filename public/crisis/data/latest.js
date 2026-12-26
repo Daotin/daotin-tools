@@ -1,7 +1,7 @@
 window.CRISIS_DATA = {
-  "generated_at": "2026-12-25T03:20:44+00:00",
-  "as_of": "2026-12-25",
-  "data_fetched_at": "2026-12-25T03:20:40+00:00",
+  "generated_at": "2026-12-26T03:18:31+00:00",
+  "as_of": "2026-12-26",
+  "data_fetched_at": "2026-12-26T03:18:27+00:00",
   "level": {
     "level": "正常",
     "decided_by": [],
@@ -619,8 +619,8 @@ window.CRISIS_DATA = {
       "measure_unit": null,
       "measure_decimals": null,
       "cumulative": null,
-      "value": -14.424106,
-      "date": "2026-12-24",
+      "value": -14.264425,
+      "date": "2026-12-25",
       "level": null,
       "label": "下跌",
       "missing_reason": null,
@@ -682,7 +682,7 @@ window.CRISIS_DATA = {
   "fetch_failures": [],
   "warnings": [],
   "backtest": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "nodes": [
       {
         "id": "N1",
